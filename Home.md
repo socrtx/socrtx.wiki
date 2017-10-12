@@ -12,12 +12,12 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 ## 
 **professions**|**Llamada**|**Acción**
 --|--|--
-**Relación**|GET /professions<br>[{ id: 1, description: ”Electricistas”, cost: 65000, expert: true }, { id: 123, description: ”Fontaneros”, cost: 55000, expert: false}]|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
+**Relación**|GET /professions<br>[{ id: 1, description: ”Electricistas”, cost: 65000, expert: true },<br> { id: 123, description: ”Fontaneros”, cost: 55000, expert: false}]|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
 **Detalle**|GET /professions/{**id**}|Recuperará la profesión con el id indicado en la URL y lo devolverá en formato JSON.
 **Alta**|POST /professions/ <br> { id: 123, description: ”Fontanero”, cost: 55000, expert: true }|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professions/{**id**} |Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professions/{**id**} |Eliminará la profesión con el id indicado en la URL.
-**Profesionales de una Profesión**|GET /professions/{**id**}/professionals<br>[{ id: 123, phone: 686573341, city: ”Madrid”, type: “Calderas” },{ id: 124, phone: 999888333, city: ”Toledo”, type: “Desagües” }]/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual al **id**
+**Profesionales de una Profesión**|GET /professions/{**id**}/professionals<br>[{ id: 123, phone: 686573341, city: ”Madrid”, type: “Calderas” },<br>{ id: 124, phone: 999888333, city: ”Toledo”, type: “Desagües” }]/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual al **id**
 
 # professionals- API Rest 
 ## 
