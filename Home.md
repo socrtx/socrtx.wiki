@@ -23,10 +23,10 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 ## 
 **professions**|**Llamada**|**Acción**
 --|--|--
-**Relación**|GET /professionals|Recuperará todos los profesionales (professionals) y lo devolverá en formato JSON. <br><br> { id: 123, phone: 686573341, city: ”Madrid”, type: “Calderas” }
+**Relación**|GET /professionals|Recuperará todos los profesionales (professionals) y lo devolverá en formato JSON. <br><br> [{ id: 31, phone: 686573341, city: ”Madrid”, type: “Calderas” }, { id: 32, phone: 666333444, city: ”Toledo”, type: “Bajadas” }]
 **Detalle**|GET /professionals/{**id**} |Recuperará un profesional con el id indicado en la URL y lo devolverá en formato JSON. <br><br> { id: 123, phone: 686573341, city: ”Madrid”, type: “Calderas” }
 **Alta**|POST /professionals/|Insertará un profesional con los datos aportados en la petición en formato JSON.
-**Modificación**|PUT /professionals/{**id**} <br><br> { phone: 333444555, city: ”Toledo”}|Actualizará un profesional con el id indicado en la URL con los datos aportados en la petición en formato JSON <br><br> { id: 123, phone: 333444555, city: ”Toledo”, type: “Calderas” }
+**Modificación**|PUT /professionals/{**id**} <br><br> { phone: 333444555, city: ”Toledo”}|Actualizará un profesional con el id indicado en la URL con los datos aportados en la petición en formato JSON 
 **Baja**|DELETE /professionals/{**id**}|Eliminará un profesional con el **id**indicado en la URL.
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
