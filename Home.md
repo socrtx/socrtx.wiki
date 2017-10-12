@@ -13,6 +13,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 ## 
 Profesiones| Llamada | Acción | Parámetros | Respuesta | Excepciones
 --|--|--|--|--|--
+1|2|3|4|5|6
 
 ALTA | POST /professions | Insertará una nueva profesión con los datos aportados en la petición en formato JSON. | | Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.| .
 --|--|--|--|--|--
@@ -28,6 +29,7 @@ Ejemplo: `GET /professions/2/professionals`
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
+
 -- | `OK (200) {{"id":2,"name":"Informática"},[3,5,7]}}` | `BAD_REQUEST(400)`<br> `{"error":"ThemeIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
 
 
