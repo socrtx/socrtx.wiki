@@ -12,7 +12,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 ## 
 **professions**|**Llamada**|**Acción**
 --|--|--
-**Relación**|GET /professions|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
+**Relación**|GET /professions<br>[{ id: 1, description: ”Electricistas”, cost: 65000, expert: true }, { id: 123, description: ”Fontaneros”, cost: 55000, expert: false}]|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
 **Detalle**|GET /professions/{**id**}|Recuperará la profesión con el id indicado en la URL y lo devolverá en formato JSON.
 **Alta**|POST /professions/ <br> { id: 123, description: ”Fontanero”, cost: 55000, expert: true }|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professions/{**id**} |Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
