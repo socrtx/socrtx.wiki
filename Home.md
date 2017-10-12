@@ -17,7 +17,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 **Alta**|POST /professions/ { id: 123, description: ”Fontanero”, cost: 55000, expert: true }|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professions/{**id**} |Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professions/{**id**} |Eliminará la profesión con el id indicado en la URL.
-**Profesionales de una Profesión**|GET /professions/{**id**}/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual a 2
+**Profesionales de una Profesión**|GET /professions/{**id**}/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual al **id**
 
 # professionals- API Rest 
 ## 
@@ -27,27 +27,10 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 **Detalle**|GET /professionals/{**id**}|Recuperará un profesional con el id indicado en la URL y lo devolverá en formato JSON.
 **Alta**|POST /professionals/|Insertará un profesional con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professionals/{**id**}|Actualizará un profesional con el id indicado en la URL con los datos aportados en la petición en formato JSON
-**Baja**|DELETE /professionals/{**id**}|Eliminará un profesional con el id indicado en la URL.
-
-
-
-
-
-ALTA | POST /professions | Insertará una nueva profesión con los datos aportados en la petición en formato JSON. | | Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.| .
---|--|--|--|--|--
-## POST /professions Add a new profession
-## PUT /professions Update an exiting profession
-## GET /professions/{Id} Find profession by Id
-## POST /professions/{Id} Update a profession with with data
-## DELETE /professions/{Id} Delete a profession
-
-## LISTADO Profesionales para una Profesión
- `GET /professions/{id}/professionals`  
-Ejemplo: `GET /professions/2/professionals`
+**Baja**|DELETE /professionals/{**id**}|Eliminará un profesional con el **id**indicado en la URL.
 
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
-
 -- | `OK (200) {{"id":2,"name":"Informática"},[3,5,7]}}` | `BAD_REQUEST(400)`<br> `{"error":"ThemeIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
 
 
