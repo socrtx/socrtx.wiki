@@ -1,7 +1,7 @@
 # Introducción
-> Sisprofesión de Gestión de Profesiones y Profesionales.
+> Sistema de gestión de Profesiones y Profesionales.
 >
-> Esta aplicación permitirá crear un sisprofesión de gestión de Profesiones y realizar la gestión de profesionales para cada una de las profesiones.
+> Esta aplicación permitirá crear un Sistema de gestión de Profesiones y profesionales para cada uno de ellos.
 
 ## ENTIDADES
 A continuación presentamos el diagrama de clases del paquete de entidades:  
