@@ -17,7 +17,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 **Alta**|POST /professions/ <br> { id: 123, description: ”Fontanero”, cost: 55000, expert: true }|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professions/{**id**} |Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professions/{**id**} |Eliminará la profesión con el id indicado en la URL.
-**Profesionales de una Profesión**|GET /professions/{**id**}/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual al **id**
+**Profesionales de una Profesión**|GET /professions/{**id**}<br>[{ id: 123, phone: 686573341, city: ”Madrid”, type: “Calderas” },{ id: 124, phone: 999888333, city: ”Toledo”, type: “Desagües” }]/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual al **id**
 
 # professionals- API Rest 
 ## 
