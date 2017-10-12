@@ -13,7 +13,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 ## 
 Profesiones| Llamada | Acción | Parámetros | Respuesta | Excepciones
 --|--|--|--|--|--
-1|2|3|4|5|6
+ALTA|POST /professions|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.|4|5|6
 
 ALTA | POST /professions | Insertará una nueva profesión con los datos aportados en la petición en formato JSON. | | Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.| .
 --|--|--|--|--|--
