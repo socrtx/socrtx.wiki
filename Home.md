@@ -14,7 +14,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 --|--|--
 **Relación**|GET /professions|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
 **Detalle**|GET /professions/7|Recuperará la profesión con el id indicado en la URL y lo devolverá en formato JSON.
-**Alta**|POST /professions/|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
+**Alta**|POST /professions/  { id: 123, description: ”Fontanero”, cost: 55000, expert: true }|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professions/{/77|Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professions/57|Eliminará la profesión con el id indicado en la URL.
 **Profesionales de una Profesión**|GET /professions/2/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual a 2
@@ -25,12 +25,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 --|--|--
 **Relación**|GET /professionals|Recuperará todos los profesionales (professionals) y lo devolverá en formato JSON.
 **Detalle**|GET /professionals/7|Recuperará un profesional con el id indicado en la URL y lo devolverá en formato JSON.
-**Alta**|POST /professionals/ 
-{id: 123,
-description : ”Fontanero”,
-cost: 55000
-expert: true }
-|Insertará un profesional con los datos aportados en la petición en formato JSON.
+**Alta**|POST /professionals/|Insertará un profesional con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professionals/{/77|Actualizará un profesional con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professionals/57|Eliminará un profesional con el id indicado en la URL.
 
