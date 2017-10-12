@@ -10,7 +10,7 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 
 # professions - API Rest 
 ## 
-professions| Llamada | Acción 
+**professions**|**Llamada**|**Acción**
 --|--|--
 **Relación**|GET /professions|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
 **Detalle**|GET /professions/7|Recuperará la profesión con el id indicado en la URL y lo devolverá en formato JSON.
@@ -21,7 +21,7 @@ professions| Llamada | Acción
 
 # professionals- API Rest 
 ## 
-##professions| Llamada | Acción 
+**professions**|**Llamada**|**Acción**
 --|--|--
 **Relación**|GET /professionals|Recuperará todos los profesionales (professionals) y lo devolverá en formato JSON.
 **Detalle**|GET /professionals/7|Recuperará un profesional con el id indicado en la URL y lo devolverá en formato JSON.
