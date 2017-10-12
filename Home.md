@@ -14,21 +14,21 @@ professions| Llamada | Acción
 --|--|--
 **Relación**|GET /professions|Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.
 **Detalle**|GET /professions/7|Recuperará la profesión con el id indicado en la URL y lo devolverá en formato JSON.
-**Alta **|POST /professions/|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
+**Alta**|POST /professions/|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professions/{/77|Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professions/57|Eliminará la profesión con el id indicado en la URL.
 **Profesionales de una Profesión**|GET /professions/2/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual a 2
 
 # professionals- API Rest 
 ## 
-professions| Llamada | Acción 
+##professions| Llamada | Acción 
 --|--|--
 **Relación**|GET /professionals|Recuperará todos los profesionales (professionals) y lo devolverá en formato JSON.
 **Detalle**|GET /professionals/7|Recuperará un profesional con el id indicado en la URL y lo devolverá en formato JSON.
-**Alta **|POST /professionals/|Insertará un profesional con los datos aportados en la petición en formato JSON.
+**Alta**|POST /professionals/|Insertará un profesional con los datos aportados en la petición en formato JSON.
 **Modificación**|PUT /professionals/{/77|Actualizará un profesional con el id indicado en la URL con los datos aportados en la petición en formato JSON
 **Baja**|DELETE /professionals/57|Eliminará un profesional con el id indicado en la URL.
-**Profesionales de una**|GET /professions/2/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual a 2
+
 
 
 
