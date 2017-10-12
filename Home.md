@@ -11,9 +11,9 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 # API Rest professions
 
 ## 
-Profesiones| Llamada | Acción | Parámetros | Respuesta | Excepciones
---|--|--|--|--|--
-ALTA|POST /professions|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.|4|5|6
+Profesiones| Llamada | Acción 
+--|--|--
+ALTA|POST /professions|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
 
 ALTA | POST /professions | Insertará una nueva profesión con los datos aportados en la petición en formato JSON. | | Recuperará todos las profesiones (professions) y lo devolverá en formato JSON.| .
 --|--|--|--|--|--
