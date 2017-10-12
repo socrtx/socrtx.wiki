@@ -5,8 +5,8 @@
 
 ## ENTIDADES
 A continuación presentamos el diagrama de clases del paquete de entidades:  
-![api-architecture-simulation-theme-entities](https://github.com/socrtx/APAW-ECP2-Karlos/blob/develop/docs/ejercicio.png)
 
+![api-architecture-profesional-entities](https://github.com/socrtx/APAW-ECP2-Karlos/blob/develop/docs/ejercicio.png)
 
 # API Rest professions
 
