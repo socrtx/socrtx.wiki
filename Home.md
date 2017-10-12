@@ -29,27 +29,14 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 **Modificación**|PUT /professionals/{**id**} <br><br> { phone: 333444555,<br> city: ”Toledo”}|Actualizará un profesional con el id indicado en la URL con los datos aportados en la petición en formato JSON 
 **Baja**|DELETE /professionals/{**id**}|Eliminará un profesional con el **id**indicado en la URL.
 
-Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
+PETICIÓN|RESPUESTA|EXCEPCIÓN
 --|--|--
--- | `OK (200) {{"id":2,"name":"Informática"},[3,5,7]}}` | `BAD_REQUEST(400)`<br> `{"error":"ThemeIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
-
-
-## ALTA profesión `POST /professions` 
-> Admite varias veces una misma descripción de la profesión, No admite peticiones sin la descripción de la profesión o con la profesión vacía
-
-Ejemplo: `POST /professions  {Informática}`
-
- Entrada | Respuesta | Respuesta sin profesión
---|--|--
-`themeName: String`<br>Nombre del profesión | `CREATED (201)` | `BAD_REQUEST(400) {"error":"ThemeFieldInvalidException"}`
-
-## DETALLE profesión `GET /professions/{id}`  
-Ejemplo: `GET /professions/2`
-
-Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
---|--|--
--- | `OK (200) {"id":2,"name":"Informática"}` | `BAD_REQUEST(400)`<br> `{"error":"ThemeIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
-
+Relación|OK (200) JSON|BAD_REQUEST(400) {"error":"EntityIdNotFoundException"} <br>BAD_REQUEST(400) {"error":"EntityFieldInvalidException"}
+Detalle|OK (200) JSON|BAD_REQUEST(400) {"error":"EntityIdNotFoundException"} <br>BAD_REQUEST(400) {"error":"EntityFieldInvalidException"}
+Alta |CREATED (201)|BAD_REQUEST(400) {"error":"EntityIdNotFoundException"} <br>BAD_REQUEST(400) {"error":"EntityFieldInvalidException"}
+Modificación|OK (200) |BAD_REQUEST(400) {"error":"EntityIdNotFoundException"} <br>BAD_REQUEST(400) {"error":"EntityFieldInvalidException"}
+Baja|OK (200) |BAD_REQUEST(400) {"error":"EntityIdNotFoundException"} <br>BAD_REQUEST(400) {"error":"EntityFieldInvalidException"}
+Entidades de Entidad|OK (200) JSON|BAD_REQUEST(400) {"error":"EntityIdNotFoundException"} <br>BAD_REQUEST(400) {"error":"EntityFieldInvalidException"}
 
 
 
