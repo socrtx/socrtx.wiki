@@ -5,7 +5,7 @@
 FEM. Gestión de Ficheros y Preferencias
 > A partir de la app del juego conocido como [Solitario Celta](https://es.wikipedia.org/wiki/Senku), que consiste en ir saltando piezas en horizontal o en vertical con el objetivo de que finalmente quede el menor número de piezas en el tablero. 
 > En este proyecto se trabajará sobre los aspectos relacionados con la persistencia de datos (empleando ficheros) y las preferencias del usuario. 
-Para ello se recomienda comenzar con la lectura de los documentos [Configuración](https://developer.android.com/guide/topics/ui/settings.html?hl=es) y [Develop | Training | Getting Started | Saving Data](https://developer.android.com/training/basics/data-storage/files.html) Files. 
+Para ello se recomienda comenzar con la lectura de los documentos [Settings](https://developer.android.com/guide/topics/ui/settings.html?hl=es) y [Saving Data](https://developer.android.com/training/basics/data-storage/files.html) Files. 
 
 
 
