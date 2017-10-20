@@ -14,7 +14,12 @@ Partiendo del proyecto Solitario Celta, se deberá continuar con el desarrollo d
 * **Recuperar partida**: si existe, recupera el estado de una partida guardada (si se ha modificado la partida actual, se deberá solicitar confirmación).
 * **Guardar puntuación**: al finalizar cada partida se deberá guardar la información necesaria para generar un listado de resultados. Dicho listado deberá incluir -al menos- el nombre del jugador, el día y hora de la partida y el número de piezas que quedaron en el tablero.
 * **Mejores resultados**: esta opción mostrará el histórico con los mejores resultados obtenidos ordenados por número de piezas. Incluirá una opción para eliminar todos los resultados guardados.
-* **Opcionalmente**: se propone mostrar el número de fichas que quedan, añadir un cronómetro a la partida (y/o guardar el tiempo empleado), permitir guardar más de una partida, filtrar los mejores resultados por número de fichas o por jugador, añadir preferencias para modificar los colores empleados por la app, etc.
+* **Opcionalmente**: se propone 
+> * mostrar el número de fichas que quedan, 
+> * añadir un cronómetro a la partida (y/o guardar el tiempo empleado), 
+> * permitir guardar más de una partida, 
+> * filtrar los mejores resultados por número de fichas o por jugador
+> * añadir preferencias para modificar los colores empleados por la app, etc.
 
 ***
 
