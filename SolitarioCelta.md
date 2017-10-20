@@ -1,6 +1,11 @@
-Front End Mobiles. 
-Gestión de Ficheros y Preferencias (35%)
+# MIW-UPM. Práctica FEM1: Se ha desarrollado el juego conocido -entre otros nombres- como [Solitario Celta](https://es.wikipedia.org/wiki/Senku), que consiste en ir saltando piezas en horizontal o en vertical con el objetivo de que finalmente quede el menor número de piezas en el tablero..  
+>
 
+> #### [Máster en Ingeniería Web por la Universidad Politécnica de Madrid (miw-upm)](http://miw.etsisi.upm.es)
+> #### Asignatura: *Front-end para Móviles*
+> #### Profesor: F. Javier Gil Rubio
+ 
+Gestión de Ficheros y Preferencias (35%)
 
 En este proyecto se trabajará sobre los aspectos relacionados con la persistencia de datos (empleando ficheros) y las preferencias del usuario. Para ello se recomienda comenzar con la lectura de los documentos Settings y Saving Files. Para trabajar sobre estos aspectos se ha desarrollado el juego conocido -entre otros nombres- como Solitario Celta, que consiste en ir saltando piezas en horizontal o en vertical con el objetivo de que finalmente quede el menor número de piezas en el tablero.
 
