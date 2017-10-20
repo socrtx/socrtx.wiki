@@ -15,7 +15,10 @@ Partiendo del proyecto Solitario Celta, se deberá continuar con el desarrollo d
 * **Guardar puntuación**: al finalizar cada partida se deberá guardar la información necesaria para generar un listado de resultados. Dicho listado deberá incluir -al menos- el nombre del jugador, el día y hora de la partida y el número de piezas que quedaron en el tablero.
 * **Mejores resultados**: esta opción mostrará el histórico con los mejores resultados obtenidos ordenados por número de piezas. Incluirá una opción para eliminar todos los resultados guardados.
 * **Opcionalmente**: se propone mostrar el número de fichas que quedan, añadir un cronómetro a la partida (y/o guardar el tiempo empleado), permitir guardar más de una partida, filtrar los mejores resultados por número de fichas o por jugador, añadir preferencias para modificar los colores empleados por la app, etc.
-**Notas**:
-Sólo se deberá subir un único fichero comprimido con el proyecto. Antes de generarlo se deberán eliminar los directorios y ficheros innecesarios (/.git, /.gradle, /.idea, /build, /app/build, ...)
 
-Se añadirá un fichero en el directorio raíz del proyecto con las aclaraciones y observaciones que se consideren oportunas.
+***
+
+**Notas**:
+> Sólo se deberá subir un único fichero comprimido con el proyecto. Antes de generarlo se deberán eliminar los directorios y ficheros innecesarios (/.git, /.gradle, /.idea, /build, /app/build, ...)
+
+> Se añadirá un fichero en el directorio raíz del proyecto con las aclaraciones y observaciones que se consideren oportunas.
