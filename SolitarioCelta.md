@@ -1,7 +1,6 @@
 ## [Máster en Ingeniería Web por la Universidad Politécnica de Madrid (miw-upm)](http://miw.etsisi.upm.es)
-## *Front-end para Móviles*
-## Carlos Blanco Vaquerizo
-## MIW-UPM. Práctica FEM1
+### *Front-end para Móviles* Práctica FEM1
+#### Carlos Blanco Vaquerizo
 FEM. Gestión de Ficheros y Preferencias
 * A partir de la app del juego conocido como [Solitario Celta](https://es.wikipedia.org/wiki/Senku), que consiste en ir saltando piezas en horizontal o en vertical con el objetivo de que finalmente quede el menor número de piezas en el tablero. 
 * En este proyecto se trabajará sobre los aspectos relacionados con la persistencia de datos (empleando ficheros) y las preferencias del usuario. 
