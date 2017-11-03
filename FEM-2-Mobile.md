@@ -11,7 +11,7 @@
 
 ***
 
-### contacts- API Rest 
+### API Rest - contacts
 **contacts**|**Llamada**|**Acción**
 --|--|--
 **Relación**|GET /contacts|Recuperará todos las contactos(contacts) y lo devolverá en formato JSON. <br><br> [{"id": "1", "first_name": "Adela Antonia", "middle_name": "Aguirre", "address": "Calle Vázquez de Coronado, 5 01 B", "email": "m.aguirrea@gmail.com", "phone": "607609590"},<br> {"id": "2", "first_name": "Santiago", "middle_name": "Ahuese", "address": "Calle Francisco Pizarro, 1 Bajo B", "email": "m.ahueses@gmail.com", "phone": "685208925" }]  
