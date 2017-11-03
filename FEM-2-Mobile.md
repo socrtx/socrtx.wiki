@@ -4,9 +4,9 @@ La presente tarea pretende abarcar los diferentes conceptos y técnicas estudiad
 
 * La primera aplicación (gestor de información) se deberá conectar a servicios externos para la obtención/gestión de información. 
 Por ejemplo, se puede desarrollar una aplicación para realizar el seguimiento de las novedades sobre un grupo musical, sobre una película, información sobre tráfico, emisiones, etc. Como origen de la información se pueden emplear APIs de sitios como Gracenote, TMDb, Spotify, etc. (p.e. en Mashape es sencillo encontrar APIs libres sobre casi cualquier temática). Para realizar la conexión a servicios externos se recomienda el empleo de bibliotecas como Retrofit o Volley.
-Dicho gestor de información además empleará una base de datos en el dispositivo y un proporcionará un proveedor de contenidos
+* Dicho gestor de información además empleará una base de datos en el dispositivo y un proporcionará un proveedor de contenidos
 En la base de datos se pueden guardar las películas favoritas del usuario, o sus artistas preferidos, etc. Adicionalmente también se sugiere el empleo de preferencias en caso de que la aplicación así lo requiera. El proveedor de contenidos proporcionará la interfaz de acceso a la información a la segunda aplicación.
-La segunda aplicación (cliente) accederá a la información proporcionada por el gestor de contenidos. Se propone, por ejemplo, desarrollar un sistema de notas o calificaciones propio del usuario sobre la información gestionada en el gestor de contenidos.
+* La segunda aplicación (cliente) accederá a la información proporcionada por el gestor de contenidos. Se propone, por ejemplo, desarrollar un sistema de notas o calificaciones propio del usuario sobre la información gestionada en el gestor de contenidos.
 Para evaluar la tarea se tendrá en cuenta el tipo de servicio externo empleado, valorándose muy positivamente el almacenamiento de información en dicho servicio (es decir, el empleo del servicio externo tanto para obtener información, como para su almacenamiento).
 
 NOTA: El fichero enviado deberá permitir abrir el proyecto con Android Studio para su reconstrucción. Al igual que en la tarea anterior, se deberá incluir un documento describiendo el trabajo realizado (y también se deberán eliminar todos aquellos ficheros o directorios innecesarios para la reconstrucción del proyecto).
