@@ -14,7 +14,6 @@ DELET https://api.contactos.es/{phoneNumber}
 App 2: Content Provider Client - Agenda Telefónica - CRUD Contactos, con persistencia de datos CSV, ListView Contactos, Permite realizar llamadas.
 
 ***
-
 # contacts- API Rest 
 **contacts**|**Llamada**|**Acción**
 --|--|--
