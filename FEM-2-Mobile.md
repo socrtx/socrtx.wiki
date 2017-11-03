@@ -18,15 +18,14 @@ App 2: Content Provider Client - Agenda Telefónica - CRUD Contactos, con persis
 # contacts- API Rest 
 **contacts**|**Llamada**|**Acción**
 --|--|--
-**Relación**|GET /contacts|Recuperará todos las contactos(contacts) y lo devolverá en formato JSON. <br><br>[{ id: 1, description: ”Electricistas”, cost: 65000, expert: true },<br> {
-  {
+**Relación**|GET /contacts|Recuperará todos las contactos(contacts) y lo devolverá en formato JSON. <br><br>{
     "id": "1",
     "first_name": "Adela Antonia",
     "middle_name": "Aguirre",
     "address": "Calle Vázquez de Coronado, 5 01 B",
     "email": "m.aguirrea@gmail.com",
     "phone": "607609590"
-  },
+  },<br> 
   {
     "id": "2",
     "first_name": "Santiago",
