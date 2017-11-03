@@ -18,16 +18,13 @@ App 2: Content Provider Client - Agenda Telefónica - CRUD Contactos, con persis
 # contacts- API Rest 
 **contacts**|**Llamada**|**Acción**
 --|--|--
-**Relación**|GET /contacts|Recuperará todos las profesiones (contacts) y lo devolverá en formato JSON. <br><br>[{ id: 1, description: ”Electricistas”, cost: 65000, expert: true },<br> { id: 2, description: ”Fontaneros”, cost: 55000, expert: false}]
-**Detalle**|GET /contacts/{**id**}|Recuperará la profesión con el id indicado en la URL y lo devolverá en formato JSON.<br> <br>{ id: 1, description: ”Fontanero”, cost: 55000, expert: true }
-**Alta**|POST /contacts/ <br> <br>{ id: 1,<br> description: ”Fontanero”,<br> cost: 55000,<br> expert: true }|Insertará una nueva profesión con los datos aportados en la petición en formato JSON.
-**Modificación**|PUT /contacts/{**id**}<br> { id: 1,<br> description: ”Electricistas” }|Actualizará la profesión con el id indicado en la URL con los datos aportados en la petición en formato JSON
-**Baja**|DELETE /contacts/{**id**} |Eliminará la profesión con el id indicado en la URL.
-**Profesionales de una Profesión**|GET /contacts/{**id**}/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la profesión con Id igual al **id**<br><br>[{ id: 10, phone: 686573341, city: ”Madrid”, type: “Calderas” },<br>{ id: 11, phone: 999888333, city: ”Toledo”, type: “Desagües” }]
-
+**Relación**|GET /contacts|Recuperará todos las contactos(contacts) y lo devolverá en formato JSON. <br><br>[{ id: 1, description: ”Electricistas”, cost: 65000, expert: true },<br> { id: 2, description: ”Fontaneros”, cost: 55000, expert: false}]
+**Detalle**|GET /contacts/{**id**}|Recuperará la contactocon el id indicado en la URL y lo devolverá en formato JSON.<br> <br>{ id: 1, description: ”Fontanero”, cost: 55000, expert: true }
+**Alta**|POST /contacts/ <br> <br>{ id: 1,<br> description: ”Fontanero”,<br> cost: 55000,<br> expert: true }|Insertará una nueva contactocon los datos aportados en la petición en formato JSON.
+**Modificación**|PUT /contacts/{**id**}<br> { id: 1,<br> description: ”Electricistas” }|Actualizará la contactocon el id indicado en la URL con los datos aportados en la petición en formato JSON
+**Baja**|DELETE /contacts/{**id**} |Eliminará la contactocon el id indicado en la URL.
+**Profesionales de una Profesión**|GET /contacts/{**id**}/professionals|Recuperá todos los profesionales (professionals) en formato JSON, para la contactocon Id igual al **id**<br><br>[{ id: 10, phone: 686573341, city: ”Madrid”, type: “Calderas” },<br>{ id: 11, phone: 999888333, city: ”Toledo”, type: “Desagües” }]
 ***
-
-
 La presente tarea pretende abarcar los diferentes conceptos y técnicas estudiados en la asignatura. Para conseguir este objetivo se propone al alumno el desarrollo de dos aplicaciones Android que cumplan los siguientes requerimientos:
 
 * La primera aplicación (gestor de información) se deberá conectar a servicios externos para la obtención/gestión de información. 
