@@ -1,5 +1,5 @@
-FEM. Persistencia y conexión con servicios remotos (40%)
-Volver a la sección FEM
+# FEM. Persistencia y conexión con servicios remotos 
+
 La presente tarea pretende abarcar los diferentes conceptos y técnicas estudiados en la asignatura. Para conseguir este objetivo se propone al alumno el desarrollo de dos aplicaciones Android que cumplan los siguientes requerimientos:
 
 La primera aplicación (gestor de información) se deberá conectar a servicios externos para la obtención/gestión de información
