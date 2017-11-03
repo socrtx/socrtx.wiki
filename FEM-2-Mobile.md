@@ -1,4 +1,16 @@
-# FEM. Persistencia y conexión con servicios remotos 
+# FEM. 2 Persistencia y conexión con servicios remotos 
+## Android Apps Contacts Content Provider on cloud (developed API)
+
+App 1: Content Provider Server and API Server
+
+- Proporciona Contactos Telefónicos.
+- Verifica que dichos contactos están en la nube, a través de una API. Descargando los que le faltan y añadiendo los que tiene de más. 
+
+POST https://api.contactos.es 
+AND 
+GET https://api.contactos.es/{phoneNumber}
+
+App 2: Content Provider Client - Agenda Telefónica - CRUD Contactos, con persistencia de datos CSV, ListView Contactos, Permite realizar llamadas.
 
 La presente tarea pretende abarcar los diferentes conceptos y técnicas estudiados en la asignatura. Para conseguir este objetivo se propone al alumno el desarrollo de dos aplicaciones Android que cumplan los siguientes requerimientos:
 
