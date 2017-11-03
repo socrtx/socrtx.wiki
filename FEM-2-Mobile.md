@@ -4,7 +4,6 @@
 #### Android Apps Contacts Content Provider on cloud (developed API)
 
 ### **Demo**
-[https://www.youtube.com/watch?v=GNXijLe9WCc&feature=youtu.be](https://www.youtube.com/watch?v=GNXijLe9WCc&feature=youtu.be)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/GNXijLe9WCc" frameborder="0" allowfullscreen></iframe>
 
