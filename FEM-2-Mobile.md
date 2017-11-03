@@ -6,8 +6,7 @@
 ### **Demo**
 [https://www.youtube.com/watch?v=GNXijLe9WCc&feature=youtu.be](https://www.youtube.com/watch?v=GNXijLe9WCc&feature=youtu.be)
 
---|--|--
-![agenda1](https://vuejsexamples.com/content/images/2017/08/OnsenUIOnsenUI.gif)|![agenda1](https://vuejsexamples.com/content/images/2017/08/OnsenUIOnsenUI.gif)|![agenda1](https://vuejsexamples.com/content/images/2017/08/OnsenUIOnsenUI.gif)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GNXijLe9WCc" frameborder="0" allowfullscreen></iframe>
 
 
 ***
